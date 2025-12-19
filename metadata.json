@@ -1,0 +1,7 @@
+{
+  "name": "液态屏幕",
+  "description": "A real-time fluid simulation controlled by hand gestures using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
